@@ -5,7 +5,7 @@ Configurar el task runer
 
 Aplastar **Ctr+ Shift + P**  y digitar **Configure task Runner** Seguido de esto eligir others y modificar del siguiente modo la sección args.
 
-En esta sección se indico que corra localmente en el puerto **8081**
+En esta sección se indico que corra localmente en el puerto **8081**.
 
     {
         // See https://go.microsoft.com/fwlink/?LinkId=733558
